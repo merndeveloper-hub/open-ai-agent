@@ -1,0 +1,12 @@
+uv init
+uv add openai
+uv addd openai-agents
+uv run (filename)
+
+pip install openai
+pip install openai-agents
+
+https://openai.github.io/openai-agents-python/
+https://aistudio.google.com/api-keys
+
+https://github.com/techloset/agentic-ai
